@@ -29,8 +29,8 @@ function App() {
       <div className="hero" id="about">
         <div className="hero-text">
           <h1>Khandker Mahmudur Rahman</h1>
-          <h2>Staff Platform Engineer</h2>
-          <p>Full Stack (Mobile + Backend + AI Tooling) | Android · iOS · React Native · Flutter · Node.js · Python</p>
+          <h2>Manager, Software Engineering</h2>
+          <p>Engineering Enablement and Mobile Enablement | People leadership · Shared services · Platform · React Native</p>
 
           <div className="contact-info">
             <a href="mailto:mahmudur85@gmail.com"><i className="fas fa-envelope"></i> mahmudur85@gmail.com</a>
@@ -48,7 +48,7 @@ function App() {
       <section id="summary">
         <h2 className="section-title">Professional Summary</h2>
         <div className="summary-content">
-          <p>Software Engineer with 15+ years of experience leading full-stack development across native mobile (iOS/Android), cross-platform (React Native, Flutter), and backend (Node.js/TypeScript, Python) platforms. Proven track record of architecting mission-critical healthcare and enterprise systems, driving CI/CD automation, building AI-powered tooling, and mentoring distributed engineering teams across multiple time zones.</p>
+          <p>Software engineering manager with 15+ years building mobile and backend platforms, now leading Engineering Enablement and Mobile Enablement at Field Nation. Owns hiring, performance, growth, and retention for the domain&apos;s engineers, plus domain health and cross-team outcomes. Partners with Delivery Leads and Software Engineering Team Leads on execution while keeping priorities grounded in customer impact and team capacity. Earlier hands-on depth across React Native, Node.js/TypeScript, and an AI-powered platform engineering assistant.</p>
           <ul style={{ marginTop: '1.25rem', marginLeft: '1.2rem', listStyleType: 'disc' }}>
             <li>Successfully led and coordinated cross-office collaboration between teams in Bangladesh and San Francisco.</li>
             <li>Recognized as a key point of contact for remote teams, enabling smooth distributed operations.</li>
@@ -196,10 +196,32 @@ function App() {
         <div className="timeline-item">
           <div className="job-header">
             <div>
+              <div className="job-title">Manager, Software Engineering</div>
+              <div className="company">Field Nation</div>
+            </div>
+            <span className="date">Dec 2026 – Present</span>
+          </div>
+          <p style={{ color: '#64748b', marginBottom: '0.75rem' }}>
+            People and domain-health leader for Engineering Enablement (shared services) and Mobile Enablement (provider-facing React Native app). Escalation path for dependencies and coverage; partners with Delivery Leads and Software Engineering Team Leads on day-to-day execution.
+          </p>
+          <ul>
+            <li>Lead Engineering Enablement and Mobile Enablement as one domain: people leadership (hiring, performance, growth, retention) and operational health across both teams.</li>
+            <li>Own Engineering Enablement&apos;s accountability for shared services that support the wider engineering organization.</li>
+            <li>Guide Mobile Enablement&apos;s ownership of the provider-facing React Native application for Android and iOS.</li>
+            <li>Partner on Buyer and Provider use cases through enablement (shared services, platform, and mobile) while product owns feature roadmaps; evaluate whether AI tooling in the domain is working as intended.</li>
+            <li>Act as escalation point when Delivery Leads or Software Engineering Team Leads cannot clear blockers alone; represent the domain to peer managers and partner teams on dependencies, coverage, and priorities.</li>
+            <li>Lead domain health conversations (cycle time, defect rate, change failure rate, platform incidents) and fold voice-of-customer input into next-quarter priorities and technical-debt investment.</li>
+            <li>Coach Delivery Leads and Software Engineering Team Leads on tactical execution; develop engineers toward Staff or people-leadership paths.</li>
+          </ul>
+        </div>
+
+        <div className="timeline-item">
+          <div className="job-header">
+            <div>
               <div className="job-title">Staff Platform Engineer — Mobile Enablement &amp; Backend</div>
               <div className="company">Field Nation</div>
             </div>
-            <span className="date">2025 – Present</span>
+            <span className="date">2025 – Nov 2026</span>
           </div>
           <p style={{ color: '#64748b', marginBottom: '0.75rem' }}>
             Building and maintaining the platform APIs and React Native mobile app powering a marketplace connecting businesses with field technicians worldwide.
